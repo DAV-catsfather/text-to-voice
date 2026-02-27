@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+soundfile
+numpy
+qwen-tts
+torch

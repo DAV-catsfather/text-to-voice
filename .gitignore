@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Project runtime data
+output/
+voices/*.wav
+voices/*.pkl
+voices/*.txt
+
+# Audio test files
+*.wav
+!story/*.wav
+
+# SSL certs
+ssl/
+
+# Claude
+.claude/
+
+# Docker
+.dockerignore
+
+# Misc
+PLAN.md
+STATUS.md
+vllm/
+Caddyfile
+ref_audio.wav
+test_output_*.wav
+test_*.py
