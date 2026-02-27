@@ -105,7 +105,7 @@ https://localhost
 
 ```yaml
 environment:
-  - TTS_BATCH_SIZE=40        # VRAM 충분하면 늘려서 속도 향상
+  - TTS_BATCH_SIZE=20        # L4 기준. VRAM 충분하면 늘려서 속도 향상
   - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 ```
 
@@ -159,9 +159,9 @@ environment:
 
 | GPU | VRAM | 권장 batch_size | 비고 |
 |-----|------|-----------------|------|
-| L4 | 24GB | 4 | batch=8 시 OOM 가능 |
-| A100 | 40GB | 8~40 | 안정적 대량 배치 |
-| T4 | 16GB | 1~2 | 제한적, 느림 |
+| L4 | 24GB | 20 | 현재 운영 환경 |
+| A100 | 40GB | 20~40 | 안정적 대량 배치 |
+| T4 | 16GB | 1~4 | 제한적, 느림 |
 
 ## HTTP 없이 사용하기 (개발용)
 
